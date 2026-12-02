@@ -69,15 +69,15 @@
 | Samuel | שְׁמוּאֵ֔ל | 1 Samuel 1:20 | Because I have asked him of the Lord |
 | Ichabod | כָבוֹד֙ | 1 Samuel 4:21 | The glory is departed from Israel |
 | Ebenezer | הָעָ֑זֶר | 1 Samuel 7:12 | Hitherto hath the Lord helped us |
-| Baal-perazim | פְּרָצִֽים | 2 Samuel 5:20 | The Lord hath broken forth upon mine enemies before me, as the breach of waters |
-| Perez-uzzah | עֻזָּ֔ה | 2 Samuel 6:8 | because the Lord had made a breach upon Uzzah |
+| Baal-perazim | פְּרָצִֽים בַּ֥עַל | 2 Samuel 5:20 | The Lord hath broken forth upon mine enemies before me, as the breach of waters |
+| Perez-uzzah | עֻזָּ֔ה פֶּ֣רֶץ | 2 Samuel 6:8 | because the Lord had made a breach upon Uzzah |
 | Jedidiah | יְדִ֣ידְיָ֑הּ | 2 Samuel 12:25 | because of the Lord |
 | Absalom's place | יַ֣ד | 2 Samuel 18:18 | for he said, I have no son to keep my name in remembrance |
 | Peleg | פֶּ֗לֶג | 1 Chronicles 1:19 | because in his days the earth was divided |
 | Jabez | יַעְבֵּץ֙ | 1 Chronicles 4:9 | Because I bare him with sorrow |
 | Beriah | בְּרִיעָ֔ה | 1 Chronicles 7:23 | because it went evil with his house |
-| Perez-uzza | עֻזָּ֔א | 1 Chronicles 13:11 | because the Lord had made a breach upon Uzza |
-| Baal-perazim | פְּרָצִֽים | 1 Chronicles 14:11 | God hath broken in upon mine enemies by mine hand like the breaking forth of waters |
+| Perez-uzza | פֶּ֣רֶץ עֻזָּ֔א | 1 Chronicles 13:11 | because the Lord had made a breach upon Uzza |
+| Baal-perazim | בַּ֥עַל פְּרָצִֽים | 1 Chronicles 14:11 | God hath broken in upon mine enemies by mine hand like the breaking forth of waters |
 | Solomon | שְׁלֹמֹה֙ | 1 Chronicles 22:9 | and I will give peace and quietness unto Israel in his days |
 | Berachah | בְּרָכָ֖ה | 2 Chronicles 20:26 | for there they blessed the Lord |
 | Maher-shalal-hash-baz | בַּֽז | Isaiah 8:3; Isaiah 8:4 | For before the child shall have knowledge to cry, My father, and my mother, the riches of Damascus and the spoil of Samaria shall be taken away before the king of Assyria |

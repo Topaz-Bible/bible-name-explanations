@@ -451,13 +451,13 @@ Ruth 1:20 · renamed · found by review · bible-data `person:Naomi_1`
 
 > for as his name is, so is he; Nabal is his name, and folly is with him
 
-### Baal-perazim · פְּרָצִֽים
+### Baal-perazim · פְּרָצִֽים בַּ֥עַל
 
 2 Samuel 5:20 · named · found by formula kjv
 
 > The Lord hath broken forth upon mine enemies before me, as the breach of waters
 
-### Perez-uzzah · עֻזָּ֔ה
+### Perez-uzzah · עֻזָּ֔ה פֶּ֣רֶץ
 
 2 Samuel 6:8 · named · found by review
 
@@ -495,7 +495,7 @@ Ruth 1:20 · renamed · found by review · bible-data `person:Naomi_1`
 
 > because it went evil with his house
 
-### Perez-uzza · עֻזָּ֔א
+### Perez-uzza · פֶּ֣רֶץ עֻזָּ֔א
 
 1 Chronicles 13:11 · named · found by review
 
@@ -503,7 +503,7 @@ Ruth 1:20 · renamed · found by review · bible-data `person:Naomi_1`
 
 *Parallel to 2 Samuel 6:8.*
 
-### Baal-perazim · פְּרָצִֽים
+### Baal-perazim · בַּ֥עַל פְּרָצִֽים
 
 1 Chronicles 14:11 · named · found by formula kjv
 
